@@ -158,6 +158,15 @@ viewBox="0 0 900 250">
 </text>
 
 <text
+    x="860"
+    y="82"
+    fill="#8b949e"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="10">
+    Jan
+</text>
+
+<text
     x="35"
     y="114"
     fill="#8b949e"
@@ -4609,6 +4618,18 @@ viewBox="0 0 900 250">
     fill="#161b22">
     <title>
         31 Dec 2026: 0 problems
+    </title>
+</rect>
+
+<rect
+    x="808"
+    y="170"
+    width="11"
+    height="11"
+    rx="3"
+    fill="#161b22">
+    <title>
+        01 Jan 2027: 0 problems
     </title>
 </rect>
 
